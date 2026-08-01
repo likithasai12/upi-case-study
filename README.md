@@ -26,4 +26,3 @@
 
 ## Conclusion
 
-## References
