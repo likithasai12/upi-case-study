@@ -4,7 +4,7 @@
 
 <img width="700" height="438" alt="images" src="https://github.com/user-attachments/assets/0d298913-3623-4594-83fd-c22d114bc0fd" />
 
-The Unified Payments Interface (UPI) is one of India's most significant digital payment innovations. Developed by the National Payments Corporation of India (NPCI), UPI enables users to transfer money instantly between bank accounts using a mobile device. Since its launch in 2016, UPI has transformed the way people make payments by providing a fast, secure, and convenient cashless payment system. .Traditionally, if people wants to transfer the amount to a person they should know that person's bank name, ifsc code, bank id all these stuff and to do that, people used to pay extra money to just transfer the money to other person.They used to suffer a lot. So India came up with this "UPI" idea and this is used world wide for instant payments. 
+The Unified Payments Interface (UPI) is one of India's most significant digital payment innovations. Developed by the National Payments Corporation of India (NPCI), UPI enables users to transfer money instantly between bank accounts using a mobile device. Since its launch in 2016, UPI has transformed the way people make payments by providing a fast, secure, and convenient cashless payment system. Traditionally, people had to know the recipient's bank name, account number, and IFSC code to transfer money. This process was often time-consuming and less convenient, people used to pay extra money to just transfer the money to other person.They used to suffer a lot. So India came up with this "UPI" idea and this is widely used for instant payments. 
 
 ## What is UPI?
 
