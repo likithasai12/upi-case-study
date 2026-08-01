@@ -1,2 +1,29 @@
-# upi-case-study
-A technical case study explaining the Unified Payments Interface (UPI), its architecture, features, security, benefits, challenges, and future.
+# UPI (Unified Payments Interface) - Case Study
+
+## Introduction
+
+## What is UPI?
+
+## History
+
+## Objectives
+
+## How UPI Works
+
+## Key Features
+
+## Technology Behind UPI
+
+## Security Features
+
+## Benefits
+
+## Challenges
+
+## Real-World Use Cases
+
+## Future of UPI
+
+## Conclusion
+
+## References
